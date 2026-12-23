@@ -24,9 +24,9 @@ description: 生成「微信小程序 + 云函数 + PC 管理后台」一体化�
 
 | 路径 | 内容 | 状态 |
 | --- | --- | --- |
-| `templates/miniprogram/` | 原生微信小程序基础工程 | 待填充 |
-| `templates/cloudfunctions/` | 云函数与云开发配置 | 待填充 |
-| `templates/admin-console/` | PC 管理后台 | 待填充 |
+| `templates/miniprogram/` | 原生微信小程序基础工程 | 可运行骨架 |
+| `templates/cloudfunctions/` | 云函数与云开发配置 | 可运行骨架 |
+| `templates/admin-console/` | PC 管理后台 | 可运行骨架 |
 
 ## 约束
 

@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="card">
+    <view class="muted">当前用户 OpenID</view>
+    <view wx:if="{{openid}}">{{openid}}</view>
+    <view wx:else class="muted">获取中...</view>
+  </view>
+
+  <view class="card">
+    <view class="btn" bindtap="onAdd">新增一条示例数据</view>
+  </view>
+
+  <view class="card">
+    <view wx:if="{{loading}}">加载中...</view>
+    <block wx:else>
+      <view wx:if="{{!items.length}}" class="muted">暂无数据</view>
+      <view wx:for="{{items}}" wx:key="_id" class="card">{{item.title}}</view>
+    </block>
+  </view>
+</view>

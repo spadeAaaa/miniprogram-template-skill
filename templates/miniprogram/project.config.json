@@ -1,0 +1,19 @@
+{
+  "miniprogramRoot": "./",
+  "cloudfunctionRoot": "../cloudfunctions/",
+  "appid": "__WECHAT_APPID__",
+  "projectname": "miniprogram-template",
+  "description": "由 miniprogram-template-skill 生成",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "coverView": true,
+    "nodeModules": false
+  },
+  "compileType": "miniprogram",
+  "condition": {}
+}
