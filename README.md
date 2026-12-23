@@ -2,7 +2,7 @@
 
 一套「微信小程序 + 云函数 + PC 管理后台」的一体化小程序模板 Skill，目标是在腾讯 SkillHub 上架，让使用者一句话拉起一套可运行的小程序工程骨架。
 
-> 当前状态：仓库骨架与三端模板可运行骨架已完成。SkillHub 上架规范待确认。
+> 当前状态：仓库骨架与三端模板可运行骨架已完成；SkillHub 上架规范已核对并完成官网发布接口实测。正式提审前需处理文件类型白名单（见 `docs/skillhub-listing.md` 2.2）。
 
 ## 它能做什么
 
@@ -44,5 +44,5 @@ miniprogram-template-skill/
 | --- | --- |
 | 仓库骨架 | 完成 |
 | 三端模板内容 | 完成（可运行骨架） |
-| SkillHub 上架规范核对 | 完成（本地预检通过，见 `docs/skillhub-listing.md`） |
+| SkillHub 上架规范核对 | 完成（本地预检 + 官网发布接口实测，见 `docs/skillhub-listing.md`） |
 | 示例工程与截图 | 待补充 |
