@@ -1,6 +1,15 @@
 ---
 name: miniprogram-template-skill
+slug: miniprogram-template-skill
+displayName: 小程序模板 Skill
+display_name: 小程序模板 Skill
+display_name_en: Mini Program Template Skill
 description: 生成「微信小程序 + 云函数 + PC 管理后台」一体化工程模板。当用户要求新建小程序、搭小程序脚手架、生成云函数模板、配套管理后台或三端联调骨架时使用。
+description_zh: 生成微信小程序 + 云函数 + PC 管理后台一体化工程模板，三端共用云函数与数据库，配置走环境变量。
+description_en: Generate an integrated WeChat mini program, cloud functions and PC admin console scaffold from one prompt.
+summary: 一句话生成三端可运行的小程序工程骨架
+version: 0.1.0
+license: MIT
 ---
 
 # 小程序模板 Skill

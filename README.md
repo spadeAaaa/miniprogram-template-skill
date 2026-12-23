@@ -44,5 +44,5 @@ miniprogram-template-skill/
 | --- | --- |
 | 仓库骨架 | 完成 |
 | 三端模板内容 | 完成（可运行骨架） |
-| SkillHub 上架规范核对 | 待确认 |
+| SkillHub 上架规范核对 | 完成（本地预检通过，见 `docs/skillhub-listing.md`） |
 | 示例工程与截图 | 待补充 |
